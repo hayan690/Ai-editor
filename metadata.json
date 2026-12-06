@@ -1,0 +1,6 @@
+{
+  "name": "AI Documentary Video Studio",
+  "description": "Documentary video assembly studio with Gemini visual matching, SRT timeline sync, and browser MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
